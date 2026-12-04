@@ -1,0 +1,10 @@
+﻿experiment_id,experiment,iou,baseline_iou,iou_change,relative_improvement_pct
+1,Baseline,,,,
+2,Linear probing,0.21632616143974812,,,
+3,Partial fine-tuning,0.20525674227917295,,,
+4,Geometric augmentation,0.34942657028029056,,,
+5,Perspective augmentation,0.2913460169715562,,,
+6,Shadow augmentation,0.24342344526609286,,,
+7,CBAM + BCE + Dice,0.27563683265005295,,,
+8,Focal + Dice,0.2442280084618443,,,
+9,CBAM + Focal + Dice,0.2023030303030303,,,
