@@ -1,0 +1,12 @@
+DeepLabV3+ ResNet50 - Baseline
+Overall Classification Report
+======================================================================
+
+              precision    recall  f1-score   support
+
+  Background     0.9630    0.9580    0.9605   4461906
+    Building     0.3301    0.3596    0.3442    256686
+
+    accuracy                         0.9255   4718592
+   macro avg     0.6465    0.6588    0.6524   4718592
+weighted avg     0.9285    0.9255    0.9270   4718592

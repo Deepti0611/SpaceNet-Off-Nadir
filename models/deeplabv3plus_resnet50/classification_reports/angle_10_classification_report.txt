@@ -1,0 +1,12 @@
+DeepLabV3+ ResNet50 - Baseline
+Viewing Angle: 10
+======================================================================
+
+              precision    recall  f1-score   support
+
+  Background     0.9667    0.9592    0.9629    743651
+    Building     0.3751    0.4258    0.3989     42781
+
+    accuracy                         0.9302    786432
+   macro avg     0.6709    0.6925    0.6809    786432
+weighted avg     0.9345    0.9302    0.9322    786432
