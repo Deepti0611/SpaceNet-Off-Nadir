@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+CBAM + BCE + Dice,C:\SpaceNet_Project\models\deeplabv3plus_cbam_bce_dice\deeplabv3plus_cbam_bce_dice_best.pth,,18,101410,312869,155276,4149037,0.17805128565283423,0.302281042975416,0.302281042975416,0.2447867258538328,0.39507413727277685,0.07012003390479316,0.6049258627272232

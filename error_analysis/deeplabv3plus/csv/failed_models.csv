@@ -1,0 +1,7 @@
+Model,Checkpoint,Error
+Geometric Augmentation,C:\SpaceNet_Project\models\deeplabv3plus_resnet50\deeplabv3plus_resnet50_aug_best.pth,"Checkpoint not found:
+C:\SpaceNet_Project\models\deeplabv3plus_resnet50\deeplabv3plus_resnet50_aug_best.pth"
+Perspective Augmentation,C:\SpaceNet_Project\models\deeplabv3plus_resnet50\deeplabv3plus_resnet50_perspective_best.pth,"Checkpoint not found:
+C:\SpaceNet_Project\models\deeplabv3plus_resnet50\deeplabv3plus_resnet50_perspective_best.pth"
+Shadow Augmentation,C:\SpaceNet_Project\models\deeplabv3plus_resnet50\deeplabv3plus_resnet50_shadow_best.pth,"Checkpoint not found:
+C:\SpaceNet_Project\models\deeplabv3plus_resnet50\deeplabv3plus_resnet50_shadow_best.pth"

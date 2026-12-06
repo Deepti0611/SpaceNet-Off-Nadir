@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Geometric Augmentation,C:\SpaceNet_Project\models\deeplabv3plus_resnet50_geometric\deeplabv3plus_resnet50_aug_best.pth,,18,122347,336410,134339,4125496,0.20628532311801126,0.3420174633059517,0.3420174633059517,0.26669238834502795,0.4766407205691,0.07539603030633098,0.5233592794309

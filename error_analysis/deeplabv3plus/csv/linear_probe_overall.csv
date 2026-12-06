@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Linear Probing,C:\SpaceNet_Project\models\deeplabv3plus_resnet50_linear_probe\deeplabv3plus_resnet50_linear_probe_best.pth,,18,49305,196509,207381,4265397,0.10879422765034918,0.19623880597014925,0.19623880597014925,0.20057848617247187,0.19208293401276266,0.04404149258186972,0.8079170659872373

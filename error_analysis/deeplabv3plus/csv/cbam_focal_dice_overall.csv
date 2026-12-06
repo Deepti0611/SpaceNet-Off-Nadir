@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+CBAM + Focal Loss + Dice,C:\SpaceNet_Project\models\deeplabv3plus_cbam_focal\deeplabv3plus_cbam_focal_best.pth,8,18,101791,178212,154895,4283694,0.23405718122410313,0.3793295558507814,0.3793295558507814,0.3635353906922426,0.39655844105249216,0.03994077867171563,0.6034415589475078

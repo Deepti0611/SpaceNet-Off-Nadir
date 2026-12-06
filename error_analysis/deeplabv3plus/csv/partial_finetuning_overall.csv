@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Partial Fine-Tuning,C:\SpaceNet_Project\models\deeplabv3plus_resnet50_partial\deeplabv3plus_resnet50_partial_best.pth,,18,102854,184535,153832,4277371,0.2331122045414883,0.3780875798373386,0.3780875798373386,0.3578912206103922,0.40069968755600227,0.04135788606931656,0.5993003124439977
