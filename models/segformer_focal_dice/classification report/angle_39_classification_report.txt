@@ -1,0 +1,14 @@
+SEGFORMER-B0 + CBAM
+VIEWING ANGLE: 39°
+======================================================================
+
+Test Images: 3
+
+              precision    recall  f1-score   support
+
+  Background     0.9780    0.9454    0.9614    743651
+    Building     0.3989    0.6298    0.4884     42781
+
+    accuracy                         0.9282    786432
+   macro avg     0.6884    0.7876    0.7249    786432
+weighted avg     0.9465    0.9282    0.9357    786432

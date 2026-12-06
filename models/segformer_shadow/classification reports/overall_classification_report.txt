@@ -1,0 +1,16 @@
+SEGFORMER-B0 + CBAM
+OVERALL CLASSIFICATION REPORT
+======================================================================
+
+Test Samples: 18
+Image Size: 512
+Threshold: 0.5
+
+              precision    recall  f1-score   support
+
+  Background     0.9783    0.9744    0.9764   4461906
+    Building     0.5840    0.6249    0.6038    256686
+
+    accuracy                         0.9554   4718592
+   macro avg     0.7812    0.7997    0.7901   4718592
+weighted avg     0.9569    0.9554    0.9561   4718592

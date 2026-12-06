@@ -1,0 +1,13 @@
+SegFormer-B0 - Classification Report
+Viewing Angle: 47
+Test Images: 3
+======================================================================
+
+              precision    recall  f1-score   support
+
+  Background     0.9805    0.9631    0.9718    743651
+    Building     0.5102    0.6677    0.5784     42781
+
+    accuracy                         0.9471    786432
+   macro avg     0.7454    0.8154    0.7751    786432
+weighted avg     0.9550    0.9471    0.9504    786432

@@ -1,0 +1,12 @@
+SegFormer-B0 - Classification Report
+Overall Classification Report
+======================================================================
+
+              precision    recall  f1-score   support
+
+  Background     0.9827    0.9569    0.9696   4461906
+    Building     0.4857    0.7071    0.5759    256686
+
+    accuracy                         0.9433   4718592
+   macro avg     0.7342    0.8320    0.7728   4718592
+weighted avg     0.9557    0.9433    0.9482   4718592
