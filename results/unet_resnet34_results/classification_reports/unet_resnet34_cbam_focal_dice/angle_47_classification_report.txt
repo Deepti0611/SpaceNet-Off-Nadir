@@ -1,0 +1,11 @@
+unet_resnet34_cbam_focal_dice
+angle_47_classification_report
+
+              precision    recall  f1-score   support
+
+  Background     0.9596    0.9590    0.9593  743651.0
+    Building     0.2949    0.2979    0.2964   42781.0
+
+    accuracy                         0.9231  786432.0
+   macro avg     0.6272    0.6284    0.6278  786432.0
+weighted avg     0.9234    0.9231    0.9232  786432.0

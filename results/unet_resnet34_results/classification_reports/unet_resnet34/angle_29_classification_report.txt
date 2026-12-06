@@ -1,0 +1,11 @@
+unet_resnet34
+angle_29_classification_report
+
+              precision    recall  f1-score   support
+
+  Background     0.9574    0.9820    0.9695  743651.0
+    Building     0.4348    0.2409    0.3100   42781.0
+
+    accuracy                         0.9417  786432.0
+   macro avg     0.6961    0.6114    0.6398  786432.0
+weighted avg     0.9290    0.9417    0.9337  786432.0

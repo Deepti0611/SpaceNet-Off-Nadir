@@ -1,0 +1,11 @@
+unet_resnet34_shadow
+overall_classification_report
+
+              precision    recall  f1-score   support
+
+  Background     0.9790    0.9004    0.9381 4461906.0
+    Building     0.2775    0.6649    0.3915  256686.0
+
+    accuracy                         0.8876 4718592.0
+   macro avg     0.6282    0.7827    0.6648 4718592.0
+weighted avg     0.9409    0.8876    0.9083 4718592.0

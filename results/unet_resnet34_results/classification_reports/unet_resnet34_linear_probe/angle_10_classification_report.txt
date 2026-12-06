@@ -1,0 +1,11 @@
+unet_resnet34_linear_probe
+angle_10_classification_report
+
+              precision    recall  f1-score   support
+
+  Background     0.9631    0.9559    0.9595  743651.0
+    Building     0.3217    0.3631    0.3411   42781.0
+
+    accuracy                         0.9237  786432.0
+   macro avg     0.6424    0.6595    0.6503  786432.0
+weighted avg     0.9282    0.9237    0.9259  786432.0
