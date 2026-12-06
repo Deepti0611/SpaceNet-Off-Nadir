@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Shadow Augmentation,D:\Users\jahna\DEEP LEARNING COURSE\SPACENET-sem5\SpaceNet-Off-Nadir\models\unet_resnet34_shadow\checkpoints\unet_resnet34_shadow_best.pth,,18,170680,444479,86006,4017427,0.24342344526609286,0.3915374865945208,0.3915374865945208,0.2774567225709126,0.6649369268288882,0.09961639711818222,0.3350630731711118

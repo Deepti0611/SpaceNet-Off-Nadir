@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Geometric Augmentation,D:\Users\jahna\DEEP LEARNING COURSE\SPACENET-sem5\SpaceNet-Off-Nadir\models\unet_resnet34_geometric\checkpoints\unet_resnet34_geometric_best.pth,,18,161542,205620,95144,4256286,0.34942657028029056,0.5178889729549505,0.5178889729549505,0.43997472505324625,0.6293370109783938,0.046083445056888245,0.37066298902160616

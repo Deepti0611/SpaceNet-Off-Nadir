@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Linear Probing,D:\Users\jahna\DEEP LEARNING COURSE\SPACENET-sem5\SpaceNet-Off-Nadir\models\unet_resnet34_linear_probe\checkpoints\unet_resnet34_linear_probe_best.pth,,18,100453,207673,156233,4254233,0.21632616143974812,0.3557041989192864,0.3557041989192864,0.3260127350499471,0.3913458466764841,0.0465435623251588,0.6086541533235159

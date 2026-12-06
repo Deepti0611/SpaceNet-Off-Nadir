@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Focal Loss + Dice,D:\Users\jahna\DEEP LEARNING COURSE\SPACENET-sem5\SpaceNet-Off-Nadir\models\unet_resnet34_focal_dice\checkpoints\unet_resnet34_focal_dice_best.pth,,18,80468,72793,176218,4389113,0.2442280084618443,0.3925775771014302,0.3925775771014302,0.5250389857824235,0.3134880749242265,0.016314328450666597,0.6865119250757735

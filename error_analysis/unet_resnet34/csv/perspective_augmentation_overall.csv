@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Perspective Augmentation,D:\Users\jahna\DEEP LEARNING COURSE\SPACENET-sem5\SpaceNet-Off-Nadir\models\unet_resnet34_perspective\checkpoints\unet_resnet34_perspective_best.pth,,18,100288,87537,156398,4374369,0.2913460169715562,0.4512284285428257,0.4512284285428257,0.5339438306934646,0.39070303795298533,0.01961874589020925,0.6092969620470147

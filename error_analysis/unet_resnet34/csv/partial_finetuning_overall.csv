@@ -1,0 +1,2 @@
+Model,Checkpoint,Checkpoint_Epoch,Test_Samples,TP,FP,FN,TN,IoU,Dice,F1,Precision,Recall,FPR,FNR
+Partial Fine-Tuning,D:\Users\jahna\DEEP LEARNING COURSE\SPACENET-sem5\SpaceNet-Off-Nadir\models\unet_resnet34_partial\checkpoints\unet_resnet34_partial_best.pth,,18,97327,217486,159359,4244420,0.20525674227917295,0.3406025207393189,0.3406025207393189,0.3091581351468967,0.3791675432240169,0.048742846666872855,0.6208324567759831
