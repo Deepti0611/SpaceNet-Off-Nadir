@@ -2,48 +2,64 @@
 
 ## Overall test performance
 
-Test images: N/A
+Test images: 18
 
 | Metric | Score |
 |---|---:|
-| IoU | N/A |
-| Dice | N/A |
-| Precision | N/A |
-| Recall | N/A |
-| F1 | N/A |
+| IoU | 0.2089 |
+| Dice | 0.3456 |
+| Precision | 0.4239 |
+| Recall | 0.2917 |
+| F1 | 0.3456 |
 
 ## Angle-wise test performance
 
 | Angle (degrees) | Samples | IoU | Dice | Precision | Recall | F1 |
 |---:|---:|---:|---:|---:|---:|---:|
-| N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| 7 | 3 | 0.2746 | 0.4309 | 0.5006 | 0.3782 | 0.4309 |
+| 10 | 3 | 0.2638 | 0.4175 | 0.4862 | 0.3658 | 0.4175 |
+| 29 | 3 | 0.1835 | 0.3100 | 0.4348 | 0.2409 | 0.3100 |
+| 39 | 3 | 0.2294 | 0.3731 | 0.4479 | 0.3197 | 0.3731 |
+| 47 | 3 | 0.1937 | 0.3246 | 0.4036 | 0.2714 | 0.3246 |
+| 53 | 3 | 0.1156 | 0.2073 | 0.2561 | 0.1742 | 0.2073 |
 
 ## Training summary
 
 | Metric | First epoch | Final epoch |
 |---|---:|---:|
-| Train Loss | N/A | N/A |
-| Validation Loss | N/A | N/A |
+| Train Loss | 1.4049 | 0.4731 |
+| Validation Loss | 1.1655 | 1.0841 |
 | Train Iou | N/A | N/A |
-| Validation Iou | N/A | N/A |
+| Validation Iou | 0.1741 | 0.1793 |
 | Train Dice | N/A | N/A |
-| Validation Dice | N/A | N/A |
+| Validation Dice | 0.2794 | 0.2985 |
 
-Best validation IoU epoch: N/A
-Best validation IoU: N/A
-Validation Dice at that epoch: N/A
+Best validation IoU epoch: 5
+Best validation IoU: 0.3182
+Validation Dice at that epoch: 0.4706
 
 ## Convergence and possible overfitting
 
-- Insufficient paired loss history for assessment.
+- Minimum paired validation loss: 0.8909 at epoch 5; final paired validation loss: 1.0841.
+- Training loss falls while validation loss rises after its minimum: possible overfitting.
 - Paired training and validation IoU unavailable.
 
 ## Off-nadir robustness
 
-Angle-wise test results unavailable.
+- Mean angle IoU (unweighted): 0.2101
+- Population standard deviation: 0.0537
+- Best angle: 7° (IoU 0.2746)
+- Worst angle: 53° (IoU 0.1156)
+- Best-to-worst IoU drop: 0.1589
+- Signed lowest-to-highest angle IoU drop (7° to 53°): 0.1589
 
 ## Graphs
 
+![training_summary.png](../graphs/individual/unet_resnet34/training_summary.png)
+![loss_curve.png](../graphs/individual/unet_resnet34/loss_curve.png)
+![iou_curve.png](../graphs/individual/unet_resnet34/iou_curve.png)
+![dice_curve.png](../graphs/individual/unet_resnet34/dice_curve.png)
+![angle_iou.png](../graphs/individual/unet_resnet34/angle_iou.png)
 
 ## Interpretation limits
 
