@@ -1,0 +1,13 @@
+DeepLabV3+ + ResNet50
+Experiment: Shadow Augmentation
+Threshold: 0.5
+Test samples: 18
+
+              precision    recall  f1-score   support
+
+  Background     0.9714    0.9027    0.9358   4461906
+    Building     0.2413    0.5378    0.3331    256686
+
+    accuracy                         0.8829   4718592
+   macro avg     0.6063    0.7203    0.6345   4718592
+weighted avg     0.9317    0.8829    0.9030   4718592

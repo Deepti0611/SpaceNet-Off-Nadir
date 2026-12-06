@@ -1,0 +1,13 @@
+DeepLabV3+ + ResNet50
+Experiment: CBAM + BCE/Dice
+Threshold: 0.5
+Test samples: 18
+
+              precision    recall  f1-score   support
+
+  Background     0.9639    0.9299    0.9466   4461906
+    Building     0.2448    0.3951    0.3023    256686
+
+    accuracy                         0.9008   4718592
+   macro avg     0.6044    0.6625    0.6244   4718592
+weighted avg     0.9248    0.9008    0.9115   4718592

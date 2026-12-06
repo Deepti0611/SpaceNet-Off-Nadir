@@ -1,0 +1,13 @@
+DeepLabV3+ + ResNet50
+Experiment: Focal + Dice
+Threshold: 0.5
+Test samples: 18
+
+              precision    recall  f1-score   support
+
+  Background     0.9712    0.9150    0.9423   4461906
+    Building     0.2636    0.5291    0.3519    256686
+
+    accuracy                         0.8940   4718592
+   macro avg     0.6174    0.7220    0.6471   4718592
+weighted avg     0.9328    0.8940    0.9102   4718592

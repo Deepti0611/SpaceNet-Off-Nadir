@@ -1,0 +1,13 @@
+DeepLabV3+ + ResNet50
+Experiment: Linear Probing
+Threshold: 0.5
+Test samples: 18
+
+              precision    recall  f1-score   support
+
+  Background     0.9536    0.9560    0.9548   4461906
+    Building     0.2006    0.1921    0.1962    256686
+
+    accuracy                         0.9144   4718592
+   macro avg     0.5771    0.5740    0.5755   4718592
+weighted avg     0.9127    0.9144    0.9135   4718592

@@ -1,0 +1,13 @@
+DeepLabV3+ + ResNet50
+Experiment: Partial Fine-Tuning
+Threshold: 0.5
+Test samples: 18
+
+              precision    recall  f1-score   support
+
+  Background     0.9653    0.9586    0.9620   4461906
+    Building     0.3579    0.4007    0.3781    256686
+
+    accuracy                         0.9283   4718592
+   macro avg     0.6616    0.6797    0.6700   4718592
+weighted avg     0.9322    0.9283    0.9302   4718592
