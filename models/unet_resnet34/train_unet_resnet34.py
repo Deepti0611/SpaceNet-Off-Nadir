@@ -1,11 +1,20 @@
 import json
+import os
+import sys
+from pathlib import Path
+
+EXPERIMENT_DIR = Path(__file__).resolve().parent
+ROOT_DIR = EXPERIMENT_DIR.parents[1]
+sys.path.insert(0, str(ROOT_DIR))
+os.chdir(ROOT_DIR)
+
 import torch
 import torch.nn.functional as F
 
 from torch.utils.data import DataLoader
 
-from pytorch_dataset import SpaceNetDataset
-from unet_resnet34_model import get_model
+from ml_pipeline.pytorch_dataset import SpaceNetDataset
+from models.unet_resnet34.unet_resnet34_model import get_model
 
 
 # ============================================================
@@ -19,8 +28,10 @@ BATCH_SIZE = 1
 LEARNING_RATE = 1e-4
 EPOCHS = 10
 
-BEST_MODEL_PATH = "unet_resnet34_best.pth"
-HISTORY_PATH = "unet_resnet34_history.json"
+CHECKPOINT_DIR = EXPERIMENT_DIR / "checkpoints"
+CHECKPOINT_DIR.mkdir(parents=True, exist_ok=True)
+BEST_MODEL_PATH = CHECKPOINT_DIR / "unet_resnet34_best.pth"
+HISTORY_PATH = EXPERIMENT_DIR / "unet_resnet34_history.json"
 
 
 # ============================================================

@@ -1,12 +1,20 @@
+import os
+import sys
+from pathlib import Path
+
+EXPERIMENT_DIR = Path(__file__).resolve().parent
+ROOT_DIR = EXPERIMENT_DIR.parents[1]
+sys.path.insert(0, str(ROOT_DIR))
+os.chdir(ROOT_DIR)
+
 import json
 import numpy as np
 import pandas as pd
 import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
-
-from pytorch_dataset import SpaceNetDataset
-from unet_resnet34_model import get_model
+from ml_pipeline.pytorch_dataset import SpaceNetDataset
+from models.unet_resnet34.unet_resnet34_model import get_model
 
 
 # =========================
@@ -14,7 +22,16 @@ from unet_resnet34_model import get_model
 # =========================
 
 METADATA_PATH = "dataset/metadata.csv"
-CHECKPOINT_PATH = "unet_resnet34_best.pth"
+CHECKPOINT_NAME = "unet_resnet34_best.pth"
+candidates = [folder / CHECKPOINT_NAME for folder in (
+    EXPERIMENT_DIR / "checkpoints", EXPERIMENT_DIR,
+    ROOT_DIR / "checkpoints", ROOT_DIR,
+)]
+found = [path for path in candidates if path.is_file()]
+if len(found) != 1:
+    raise RuntimeError(f"Expected exactly one baseline checkpoint; found {found}. Checked: {candidates}")
+CHECKPOINT_PATH = str(found[0])
+RESULTS_PATH = EXPERIMENT_DIR / "unet_resnet34_test_results.json"
 
 IMAGE_SIZE = 512
 BATCH_SIZE = 1
@@ -97,6 +114,8 @@ test_metadata = metadata[
 ].reset_index(drop=True)
 
 print("Test metadata rows:", len(test_metadata))
+if len(test_metadata) != len(test_dataset):
+    raise ValueError("Test metadata and dataset lengths differ.")
 
 
 # =========================
@@ -283,11 +302,11 @@ for angle in sorted(angle_stats.keys()):
 
     angle_results[str(angle)] = {
         "samples": stats["samples"],
-        "iou": iou,
-        "dice": dice,
-        "precision": precision,
-        "recall": recall,
-        "f1": f1
+        "iou": float(iou),
+        "dice": float(dice),
+        "precision": float(precision),
+        "recall": float(recall),
+        "f1": float(f1)
     }
 
 
@@ -300,17 +319,17 @@ results = {
     "checkpoint": CHECKPOINT_PATH,
     "test_samples": len(test_dataset),
     "overall": {
-        "iou": overall_iou,
-        "dice": overall_dice,
-        "precision": overall_precision,
-        "recall": overall_recall,
-        "f1": overall_f1
+        "iou": float(overall_iou),
+        "dice": float(overall_dice),
+        "precision": float(overall_precision),
+        "recall": float(overall_recall),
+        "f1": float(overall_f1)
     },
     "per_angle": angle_results
 }
 
-with open("unet_resnet34_test_results.json", "w") as f:
+with open(RESULTS_PATH, "w") as f:
     json.dump(results, f, indent=4)
 
 print("\nResults saved to:")
-print("unet_resnet34_test_results.json")
+print(RESULTS_PATH)
